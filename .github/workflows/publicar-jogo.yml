@@ -1,5 +1,5 @@
-# Junta as partes do zip (ramo "pacote") e publica como download.
-# Enviar: ferramenta tools/enviar.sh do projeto do jogo.
+# Junta as partes enviadas ao ramo "pacote" (zip do Windows ou APK do Android) e publica como download.
+# Enviar: tools/enviar.sh do projeto do jogo.
 name: Publicar jogo
 on:
   push:
@@ -12,8 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          cat partes/zip.* > CordaToda-windows.zip
+          V="v$(cat partes/versao.txt)"; A="$(cat partes/arquivo.txt)"
+          cat partes/parte.* > "$A"
           sha256sum -c partes/soma.txt
-          gh release create "v$(cat partes/versao.txt)" CordaToda-windows.zip --target main --title "Corda Toda $(cat partes/versao.txt)" --notes "Extraia o zip e abra CordaToda.exe."
+          if gh release view "$V" > /dev/null 2>&1; then
+            gh release upload "$V" "$A" --clobber
+          else
+            gh release create "$V" "$A" --target main --title "Corda Toda ${V#v}" --notes "Windows: extraia o zip e abra CordaToda.exe. Android: instale o CordaToda-android.apk."
+          fi
         env:
           GH_TOKEN: ${{ github.token }}

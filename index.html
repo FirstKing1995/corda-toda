@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corda Toda: você é o brinquedo, a casa é gigante</title>
+<meta name="description" content="Dirija carrinhos, pilote aviões e construa com blocos numa casa gigante. Jogo grátis para PC com Windows, feito para jogar com controle.">
+<meta property="og:title" content="Corda Toda">
+<meta property="og:description" content="Você é o brinquedo. A casa é gigante. Grátis para PC.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://firstking1995.github.io/corda-toda/img/capa.jpg">
+<link rel="icon" href="img/icone.png">
+<style>
+@font-face{font-family:Titulo;src:url(fontes/titulo.ttf);font-display:swap}
+@font-face{font-family:Texto;src:url(fontes/texto.ttf);font-weight:200 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#1a110c;color:#fff5de;font:500 1.125rem/1.6 Texto,sans-serif}
+a{color:#ffa23a}
+a:focus-visible{outline:3px solid #fff5de;outline-offset:4px}
+h1,h2{font-family:Titulo,sans-serif;font-weight:400;line-height:1;text-wrap:balance}
+.topo{min-height:100svh;display:flex;align-items:flex-end;padding:clamp(1.25rem,5vw,4.5rem);background:linear-gradient(to top,#1a110c 4%,#1a110ccc 32%,#1a110c00 72%),url(img/pista.webp) 60% center/cover}
+h1{font-size:clamp(3.5rem,9vw,7.5rem);letter-spacing:-.01em}
+.topo p{font-size:clamp(1.15rem,2.2vw,1.5rem);max-width:34ch;margin:1rem 0 1.75rem}
+.baixar{display:inline-block;background:#ff8c14;color:#24140a;font-weight:800;font-size:1.25rem;text-decoration:none;padding:1rem 1.75rem;border-radius:14px;transition:background .15s}
+.baixar:hover{background:#ffa945}
+.nota{display:block;margin-top:.9rem;font-size:1rem;color:#e8d9bd}
+main{max-width:1200px;margin:auto;padding:clamp(3.5rem,9vw,7rem) clamp(1.25rem,5vw,3rem);display:grid;gap:clamp(4rem,9vw,7.5rem)}
+.par{display:grid;grid-template-columns:7fr 5fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.par:nth-of-type(even) img{order:2}
+.par:nth-of-type(even){grid-template-columns:5fr 7fr}
+img{width:100%;height:auto;display:block;border-radius:14px}
+h2{font-size:clamp(2rem,4.4vw,3.25rem);margin-bottom:1rem}
+.par p{max-width:46ch}
+.fim{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+table{width:100%;border-collapse:collapse}
+td{padding:.55rem 0;border-bottom:1px solid #4a3527}
+td+td{text-align:right;font-weight:800;color:#ffa23a}
+ol{padding-left:1.3em}li{margin-bottom:.7rem}
+footer{max-width:1200px;margin:auto;padding:0 clamp(1.25rem,5vw,3rem) 3rem;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;font-size:1rem}
+@media(max-width:760px){.par,.par:nth-of-type(even),.fim{grid-template-columns:1fr}.par:nth-of-type(even) img{order:0}}
+</style>
+</head>
+<body>
+<header class="topo"><div>
+<h1>Corda Toda</h1>
+<p>Você é o brinquedo. A casa é gigante.</p>
+<a class="baixar" href="https://github.com/FirstKing1995/corda-toda/releases/latest/download/CordaToda-windows.zip">Baixar grátis para Windows</a>
+<span class="nota">Versão 0.3.1 de teste, 378 MB. Ainda não roda no celular.</span>
+</div></header>
+<main>
+<section class="par"><img src="img/cozinha.webp" width="1600" height="900" loading="lazy" alt="Carrinho na pista azul que cruza a cozinha"><div><h2>Pistas pelo quarto e pela cozinha</h2><p>Loopings, saltos e rampas amarelas que dão impulso. Passe do armário para a mesa sem cair da pista.</p></div></section>
+<section class="par"><img src="img/aviao.webp" width="1600" height="900" loading="lazy" alt="Avião de brinquedo voando entre argolas penduradas no teto"><div><h2>Argolas penduradas no teto</h2><p>Cada argola acelera o avião. Desvie da estante, passe rente à cama e cuidado com o ventilador.</p></div></section>
+<section class="par"><img src="img/castelo.webp" width="1280" height="720" loading="lazy" alt="Castelo de blocos montado no tapete do quarto"><div><h2>Construa com caminhão e guindaste</h2><p>Siga a planta da casa, do castelo, da ponte e do foguete, ou monte o que quiser. No fim, tire a foto para mostrar.</p></div></section>
+<section class="par"><img src="img/robo.webp" width="1600" height="900" loading="lazy" alt="Robô de corda andando no tapete entre dominós"><div><h2>Um robô que pega qualquer brinquedo</h2><p>Ande pela casa a pé, entre no carrinho, no caminhão ou no avião, e comece uma missão na argola do chão.</p></div></section>
+<section class="fim">
+<div><h2>No controle</h2><table>
+<tr><td>Acelerar e frear</td><td>RT e LT</td></tr>
+<tr><td>Virar; no avião, para trás sobe</td><td>Alavanca esquerda</td></tr>
+<tr><td>Freio de mão</td><td>RB</td></tr>
+<tr><td>Leme do avião</td><td>LB e RB</td></tr>
+<tr><td>Turbo</td><td>A</td></tr>
+<tr><td>Entrar e sair do brinquedo</td><td>Y</td></tr>
+</table></div>
+<div><h2>Como abrir</h2><ol>
+<li>Extraia o zip inteiro numa pasta e abra CordaToda.exe.</li>
+<li>O jogo ainda não tem assinatura digital. Se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.</li>
+<li>A primeira abertura demora mais. As seguintes são rápidas.</li>
+<li>Se o controle não responder, feche o Steam e abra o jogo de novo.</li>
+</ol><p>Precisa de Windows 10 ou 11 de 64 bits, placa de vídeo com Vulkan e 2 GB de memória de vídeo.</p></div>
+</section>
+</main>
+<footer><a href="creditos.txt">Créditos</a><a href="https://obrasa.com.br/privacidade">Privacidade</a><a href="https://obrasa.com.br/termos">Termos</a></footer>
+</body>
+</html>

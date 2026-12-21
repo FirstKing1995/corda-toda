@@ -145,6 +145,61 @@ MOBÍLIA, OBJETOS, TEXTURAS E CÉU: Poly Haven (https://polyhaven.com). CC0.
 - waffle_pique_cotton: colormass, Rico Cilliers
 - kloofendal_48d_partly_cloudy_puresky (céu): Poly Haven. CC0.
 
+HALL E QUINTAL (expansão casa inteira): Poly Haven (https://polyhaven.com). CC0.
+- ClassicConsole_01: Kirill Sannikov
+- ornate_mirror_01: James Ray Cock
+- lantern_chandelier_01: Kirill Sannikov
+- painted_wooden_bench: Kirill Sannikov
+- fancy_picture_frame_01: Rob Tuytel, Rico Cilliers
+- fancy_picture_frame_02: Rob Tuytel, Rico Cilliers
+- rubber_boots: L
+- side_table_tall_01: James Ray Cock
+- wicker_basket_02: Kuutti Siitonen
+- ceramic_vase_01: James Ray Cock
+- american_football: Riley Queen
+- island_tree_02: Rob Tuytel, Rico Cilliers
+- tree_small_02: Rico Cilliers
+- shrub_02: Rico Cilliers
+- shrub_04: Rico Cilliers
+- fern_02: Rob Tuytel, Rico Cilliers
+- dandelion_01: Rob Tuytel, Rico Cilliers
+- nettle_plant: Rob Tuytel, Rico Cilliers
+- weed_plant_02: Rob Tuytel, Rico Cilliers
+- periwinkle_plant: Amal Kumar
+- garden_gnome: Bhargav Kubal
+- garden_hose_wall_mounted_01: Kuutti Siitonen
+- garden_sprinkler_01: Amal Kumar
+- watering_can_metal_01: Charles Nderitu
+- wooden_picnic_table: Ulan Cabanilla
+- plastic_monobloc_chair_01: Kuutti Siitonen
+- planter_box_01: James Ray Cock
+- planter_box_02: James Ray Cock
+- tree_stump_01: Rob Tuytel
+- wooden_bucket_01: James Ray Cock
+- rubber_duck_toy: Plat251
+- football: Amal Kumar
+- rock_moss_set_01: Kless Gyzen
+- stone_01: Dario Barresi, Rico Cilliers
+- garden_gloves_01: Satyaki Mandal
+- dry_branches_medium_01: Rico Cilliers
+- leafy_grass (textura): Charlotte Baglioni
+- sparse_grass (textura): Amal Kumar
+- grass_path_2 (textura): Rob Tuytel
+- playground_sand (textura): eye-candy.xyz
+- dirt_floor (textura): eye-candy.xyz
+- brown_mud_dry (textura): Rob Tuytel
+- wood_floor_deck (textura): Dimitrios Savva
+- weathered_planks (textura): Dario Barresi, Dimitrios Savva
+- white_planks_clean (textura): Rob Tuytel
+- concrete_pavers_02 (textura): Amal Kumar
+- grey_roof_tiles (textura): Rob Tuytel
+- rough_wood (textura): Rob Tuytel
+- suburban_garden (ceu): Dimitrios Savva, Jarod Guest
+- residential_garden (ceu): Greg Zaal, Rico Cilliers
+
+BICHOS DO QUINTAL: cachorro, gato e águia (vira os passarinhos) do "Animal Pack Vol.2", de Quaternius (https://opengameart.org/node/78596). CC0. Suavizados e recoloridos para o jogo.
+Formigas, grama alta, água da piscina e sons dos bichos (tools/sons_quintal.py): feitos para este jogo.
+
 PÔSTERES: fotos da NASA, domínio público. Sem uso do logotipo da NASA e sem sugerir apoio dela.
 - Terra: PIA18033 (NASA). Saturno: PIA11141 (NASA/JPL/Space Science Institute).
 - Nebulosa "Mystic Mountain": PIA15985 (NASA/ESA/STScI).

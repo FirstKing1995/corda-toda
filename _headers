@@ -7,3 +7,5 @@
 
 /img/*
   Cache-Control: public, max-age=86400
+/versao.json
+  Cache-Control: no-cache

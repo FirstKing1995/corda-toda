@@ -1,5 +1,5 @@
 CORDA TODA: ORIGEM DE CADA PEÇA
-Conferido em 19 e 20/12/2026. Tudo aqui permite uso comercial.
+Conferido de 19 a 24/12/2026. Tudo aqui permite uso comercial.
 Os itens CC BY seguem https://creativecommons.org/licenses/by/4.0/
 
 BRINQUEDOS E PERSONAGENS
@@ -197,8 +197,34 @@ HALL E QUINTAL (expansão casa inteira): Poly Haven (https://polyhaven.com). CC0
 - suburban_garden (ceu): Dimitrios Savva, Jarod Guest
 - residential_garden (ceu): Greg Zaal, Rico Cilliers
 
+SOLDADINHOS: "Character Soldier" do "Toon Shooter Game Kit", de Quaternius (https://quaternius.com/packs/toonshootergamekit.html, cópia em https://poly.pizza/m/PpLF4rt4ah). CC0. Pintados como plástico de uma cor só, com base, para o jogo.
+
 BICHOS DO QUINTAL: cachorro, gato e águia (vira os passarinhos) do "Animal Pack Vol.2", de Quaternius (https://opengameart.org/node/78596). CC0. Suavizados e recoloridos para o jogo.
 Formigas, grama alta, água da piscina e sons dos bichos (tools/sons_quintal.py): feitos para este jogo.
+
+MUNDOS DO SEGREDO
+Bichos, do OpenGameArt (https://opengameart.org). CC0. Recoloridos, reduzidos e sem sangue para este jogo.
+- Pescador: "3D Angler Man" (https://opengameart.org/content/3d-angler-man).
+- Glutão: "Glutton Demon", conceito de RayMooHawk (https://opengameart.org/content/glutton-demon).
+- Aranha: "Exploding Spider Demon" (OpenGameArt).
+- Sem Rosto: "3D Horror Game Monster", de HorrorGameMaker.com (OpenGameArt).
+Sons gravados, do OpenGameArt. CC0. Cortados e misturados em tools/sons_terror.py.
+- monster-sound-effects-pack; monster-sound-effects-2 (Ogrebane); horror-hit-soundpack-1; horror-sfx (TinyWorlds); ambient-horror (techiew).
+Retratos: pinturas do Cleveland Museum of Art, Open Access CC0, alteradas para o jogo (https://clevelandart.org).
+- Obras de id 95286 (van Ravesteyn), 130162 (G. D. Tiepolo), 124089 (Rembrandt), 125895 (Hals), 147447 (Cornelis Jonson), 125951 (Nattier), 152263 (Tanzio da Varallo).
+Texturas: Poly Haven. CC0.
+- long_white_tiles: Jenelle van Heerden, Sergej Majboroda
+- dirty_tiles: Matterfield, Jenelle van Heerden
+- rusty_painted_metal: Amal Kumar
+- metal_grate_rusty: Rob Tuytel, Dimitrios Savva
+- decrepit_wallpaper: Rob Tuytel
+- dark_paneled_wood: Dimitrios Savva
+- dirty_carpet: Rohit Seervi
+- excavated_soil_wall: Amal Kumar
+- roots: Dario Barresi, Dimitrios Savva
+- dark_brick_wall: Dario Barresi, Dimitrios Savva
+- dirt_floor: eye-candy.xyz
+Caixinha de música: "Canção de Ninar", de Johannes Brahms, domínio público, em síntese própria.
 
 PÔSTERES: fotos da NASA, domínio público. Sem uso do logotipo da NASA e sem sugerir apoio dela.
 - Terra: PIA18033 (NASA). Saturno: PIA11141 (NASA/JPL/Space Science Institute).
@@ -214,7 +240,7 @@ FONTES: SIL Open Font License 1.1 (textos da licença em fontes/).
 
 FEITO PARA ESTE JOGO
 - Casa, escrivaninha, tapete, edredom, cortinas, pistas, argolas, rampas, blocos, armários, geladeira, torradeira, balões e bolinhas de gude (Blender e Godot).
-- Todos os sons: síntese própria em tools/sons.py, sem IA e sem gravações de terceiros.
+- Todos os outros sons: síntese própria em tools/sons.py, sem IA. As gravações de terceiros são só as dos mundos do segredo, listadas acima.
 
 MOTOR: Godot Engine 4.7.2 (https://godotengine.org/license), licença MIT:
 Copyright (c) 2014-present Godot Engine contributors.

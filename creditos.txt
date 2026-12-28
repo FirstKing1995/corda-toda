@@ -247,3 +247,48 @@ Copyright (c) 2014-present Godot Engine contributors.
 Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 Física: Jolt Physics, de Jorrit Rouwe, licença MIT.
+
+SALA, GARAGEM, LAVANDERIA E BANHEIRO: Poly Haven (https://polyhaven.com). CC0.
+- Drill_01: Fernando Quinn
+- Television_01: Gabriel Radić
+- adjustable_wrench: Mateusz Sadek
+- bench_vice_01: Yann Kervran, Antanas Kep
+- bleach_bottle: James Ray Cock
+- cleaner_tin_01: Tom Phillips
+- covered_car: MP
+- cross_pein_hammer: Tics
+- drill_press_01: Viktor
+- folding_wooden_stool: Ulan Cabanilla
+- hand_truck: Mutanzom3D
+- handsaw_wood: Konrad Szałankiewicz
+- industrial_wall_lamp: Kuutti Siitonen
+- mantel_clock_01: Yann Kervran, Rico Cilliers
+- measuring_tape_01: Kuutti Siitonen
+- metal_jerrycan: Sean Buckley
+- metal_tool_chest: Yann Kervran, John Hutcheson
+- metal_toolbox: Mateusz Sadek
+- mid_century_lounge_chair: Kuutti Siitonen
+- modern_coffee_table_01: Amin
+- modern_wooden_cabinet: Patrik Pangerl
+- multi_cleaner_5_litre: James Ray Cock
+- old_tyre: MP
+- plastic_crate_01: PierreB3D
+- pliers: PierreB3D
+- plunger: James Ray Cock
+- propane_tank: Slinc
+- screwdriver: PierreB3D
+- side_table_01: James Ray Cock
+- small_oil_can_01: Raven van de Werken
+- sofa_03: Fran Calvente
+- spray_paint_bottles: James Ray Cock
+- steel_frame_shelves_03: Ulan Cabanilla
+- tire_pump: Garrison Gager
+- vintage_grandfather_clock_01: Yann Kervran, James Ray Cock
+- wooden_broom: Balen
+- wooden_bucket_02: James Ray Cock
+- wooden_ladder_02: JN_3DPRINTINGNERD
+- Texturas novas (long_white_tiles, checkered_pavement_tiles, interior_tiles, garage_floor, brick_wall_001, quatrefoil_jacquard_fabric, curly_teddy_natural): Poly Haven. CC0.
+- Trenzinho, varal, banheira, máquinas e sons do trem: feitos para o jogo.
+
+MÚSICAS DA SALA, GARAGEM, LAVANDERIA, BANHEIRO, HALL E QUINTAL
+Compostas para o jogo. Instrumentos: MuseScore General SoundFont, licença MIT.

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ativar o Corda Toda completo</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="img/icone.png">
+<style>
+@font-face{font-family:Titulo;src:url(fontes/titulo.ttf);font-display:swap}
+@font-face{font-family:Texto;src:url(fontes/texto.ttf);font-weight:200 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#1a110c;color:#fff5de;font:500 1.125rem/1.6 Texto,sans-serif}
+main{max-width:42rem;margin:auto;padding:clamp(2rem,8vw,5rem) 1.25rem;display:grid;gap:1.1rem}
+h1,h2{font-family:Titulo,sans-serif;font-weight:400;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.2rem,7vw,3.4rem)}h2{font-size:1.5rem;margin-top:.8rem}
+a{color:#ffa23a}ol{padding-left:1.4rem;display:grid;gap:.5rem}
+button{font:800 1.25rem Texto,sans-serif;background:#ff8c14;color:#24140a;border:0;border-radius:14px;padding:1rem 1.75rem;cursor:pointer;justify-self:start}
+button:hover{background:#ffa945}a:focus-visible,button:focus-visible{outline:3px solid #fff5de;outline-offset:4px}
+[hidden]{display:none!important}.ok{color:#ffb81f;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<h1>Ativar o Corda Toda completo</h1>
+<div id="com" hidden style="display:grid;gap:1.1rem">
+<p>Sua compra foi encontrada. Falta levar a chave para o jogo, uma vez em cada aparelho.</p>
+<button id="copiar" type="button">Copiar a chave</button>
+<p id="aviso" class="ok" role="status"></p>
+<ol><li>Toque em Copiar a chave, aqui em cima, no mesmo aparelho em que você joga.</li><li>Abra o Corda Toda e entre em Versão completa, depois em Já comprei.</li><li>Toque em Colar a chave.</li></ol>
+<p>A chave é só sua: quem a tiver usa a sua compra. Não mande para outras pessoas.</p>
+</div>
+<div id="sem" style="display:grid;gap:1.1rem">
+<p>Entre na sua conta do Brasa e abra o Corda Toda completo pela sua biblioteca. Esta página volta a abrir já com a sua chave.</p>
+<p><a href="https://jogos.obrasa.com.br/#/biblioteca">Abrir a minha biblioteca</a></p>
+</div>
+<p><a href="./">Baixar o jogo</a></p>
+</main>
+<script src="ativar.js"></script>
+</body>
+</html>

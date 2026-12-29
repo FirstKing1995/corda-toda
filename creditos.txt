@@ -289,6 +289,7 @@ SALA, GARAGEM, LAVANDERIA E BANHEIRO: Poly Haven (https://polyhaven.com). CC0.
 - wooden_ladder_02: JN_3DPRINTINGNERD
 - Texturas novas (long_white_tiles, checkered_pavement_tiles, interior_tiles, garage_floor, brick_wall_001, quatrefoil_jacquard_fabric, curly_teddy_natural): Poly Haven. CC0.
 - Trenzinho, varal, banheira, máquinas e sons do trem: feitos para o jogo.
+- Helicóptero, balde, fogueiras, discos voadores e som do rotor: feitos para o jogo.
 
 MÚSICAS DA SALA, GARAGEM, LAVANDERIA, BANHEIRO, HALL E QUINTAL
 Compostas para o jogo. Instrumentos: MuseScore General SoundFont, licença MIT.

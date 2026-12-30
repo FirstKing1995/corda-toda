@@ -235,6 +235,10 @@ MÚSICAS: Kevin MacLeod (https://incompetech.com). CC BY 4.0. Volume ajustado.
 - Corridas: "Run Amok". Voos: "Pixel Peeker Polka - faster".
   Licença: https://creativecommons.org/licenses/by/4.0/
 
+- Mundo dos Brinquedos (terras e luta com dragão): feitas no Gemini, a pedido, para este jogo.
+
+VOZES do Mundo dos Brinquedos: vozes sintéticas do Google (Gemini TTS), com textos nossos.
+
 FONTES: SIL Open Font License 1.1 (textos da licença em fontes/).
 - Lilita One, de Juan Montoreano. Nunito, de Vernon Adams e colaboradores.
 

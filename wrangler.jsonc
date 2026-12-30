@@ -3,7 +3,7 @@
   "main": "servidor/sala.mjs",
   "compatibility_date": "2026-12-01",
   // Só as salas passam pelo servidor; o resto do site sai direto, sem gastar a cota.
-  "assets": { "directory": "./", "not_found_handling": "404-page", "binding": "ASSETS", "run_worker_first": ["/sala/*"] },
-  "durable_objects": { "bindings": [{ "name": "SALA", "class_name": "Sala" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Sala"] }]
+  "assets": { "directory": "./", "not_found_handling": "404-page", "binding": "ASSETS", "run_worker_first": ["/sala/*", "/salas"] },
+  "durable_objects": { "bindings": [{ "name": "SALA", "class_name": "Sala" }, { "name": "LISTA", "class_name": "Lista" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Sala"] }, { "tag": "v2", "new_sqlite_classes": ["Lista"] }]
 }

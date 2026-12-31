@@ -1,7 +1,8 @@
 // Regras da sala, sem nada da Cloudflare: o mesmo codigo roda no ar e no teste local.
 // A sala so repassa bytes: nao guarda posicao nem voz. O apelido fica so enquanto a pessoa esta na sala.
 export const MAX = 8;
-export const VERSAO = 1;
+// O mundo mudou de mapa e de monstros na 2: as duas valem, mas nao se misturam na mesma sala.
+export const VERSOES = [1, 2];
 const LIMITE = 45, FOLGA = 120, TAMANHO = 16 * 1024;
 
 const quantos = n => Math.min(MAX, Math.max(2, Math.floor(Number(n)) || MAX));
@@ -32,7 +33,8 @@ export const dono = gente => vivos(gente).sort((a, b) => a.d.ordem - b.d.ordem)[
 
 export function entrar(gente, novo, q, cod = '') {
   const recusa = m => { novo.d = null; novo.manda(JSON.stringify({ t: 'nao', m })); novo.fecha(4000, m); };
-  if (Number(q.get('v')) !== VERSAO) return recusa('versao');
+  const v = Number(q.get('v'));
+  if (!VERSOES.includes(v)) return recusa('versao');
   const eu = (q.get('eu') || '').slice(0, 32);
   if (eu.length < 8) return recusa('versao');
   // Voltou depois de cair: a ligacao velha sai e o lugar e o mesmo.
@@ -40,6 +42,7 @@ export function entrar(gente, novo, q, cod = '') {
   const outros = vivos(gente).filter(p => p !== velho);
   if (!outros.length && !velho && q.get('modo') === 'entrar') return recusa('vazia');
   if ((outros.length || velho) && q.get('modo') === 'criar') return recusa('ocupada');
+  if (outros.length && (outros[0].d.v ?? 1) !== v) return recusa('versao');
   if (!velho && outros[0]?.d.trancada) return recusa('trancada');
   // O dono diz quantos cabem ao criar; quem nao diz (versoes antigas) tem a sala inteira.
   const cabem = outros[0]?.d.cabe || velho?.d.cabe || quantos(q.get('cabe'));
@@ -53,7 +56,7 @@ export function entrar(gente, novo, q, cod = '') {
   while (usados.has(id)) id++;
   const ordem = velho ? velho.d.ordem : Math.max(0, ...outros.map(p => p.d.ordem)) + 1;
   if (velho) { velho.d.fora = true; velho.grava(); velho.fecha(4001, 'trocou'); }
-  novo.d = { id, eu, ordem, chave: outros[0]?.d.chave || velho?.d.chave || hex(32), trancada: outros[0]?.d.trancada || false, cabe: cabem, nome: apelido(q.get('nome')), nova, aberta, publica, cod };
+  novo.d = { id, eu, v, ordem, chave: outros[0]?.d.chave || velho?.d.chave || hex(32), trancada: outros[0]?.d.trancada || false, cabe: cabem, nome: apelido(q.get('nome')), nova, aberta, publica, cod };
   novo.grava();
   const todos = [...outros, novo];
   novo.manda(JSON.stringify({ t: 'oi', id, chave: novo.d.chave, dono: dono(todos), gente: todos.map(p => p.d.id), trancada: novo.d.trancada, cabe: cabem, aberta, publica, nomes: Object.fromEntries(todos.map(p => [p.d.id, p.d.nome || ''])) }));

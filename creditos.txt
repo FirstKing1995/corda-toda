@@ -1,4 +1,4 @@
-CORDA TODA: ORIGEM DE CADA PEÇA
+CHIP E GIGA (antes Corda Toda): ORIGEM DE CADA PEÇA
 Conferido de 19 a 24/12/2026. Tudo aqui permite uso comercial.
 Os itens CC BY seguem https://creativecommons.org/licenses/by/4.0/
 
@@ -226,6 +226,7 @@ Texturas: Poly Haven. CC0.
 - dirt_floor: eye-candy.xyz
 Caixinha de música: "Canção de Ninar", de Johannes Brahms, domínio público, em síntese própria.
 
+LOGO E ÍCONE: letras, engrenagem e chave feitas no Gemini em 31/12/2026 a partir da logo anterior do jogo; montagem própria.
 PÔSTERES: fotos da NASA, domínio público. Sem uso do logotipo da NASA e sem sugerir apoio dela.
 - Terra: PIA18033 (NASA). Saturno: PIA11141 (NASA/JPL/Space Science Institute).
 - Nebulosa "Mystic Mountain": PIA15985 (NASA/ESA/STScI).

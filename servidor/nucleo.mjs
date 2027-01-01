@@ -1,8 +1,8 @@
 // Regras da sala, sem nada da Cloudflare: o mesmo codigo roda no ar e no teste local.
 // A sala so repassa bytes: nao guarda posicao nem voz. O apelido fica so enquanto a pessoa esta na sala.
 export const MAX = 8;
-// O mundo mudou de mapa e de monstros na 2: as duas valem, mas nao se misturam na mesma sala.
-export const VERSOES = [1, 2];
+// O mundo mudou de mapa e de monstros na 2 e virou livros na 3: todas valem, mas nao se misturam na mesma sala.
+export const VERSOES = [1, 2, 3];
 const LIMITE = 45, FOLGA = 120, TAMANHO = 16 * 1024;
 
 const quantos = n => Math.min(MAX, Math.max(2, Math.floor(Number(n)) || MAX));

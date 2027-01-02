@@ -2,7 +2,7 @@
 // A sala so repassa bytes: nao guarda posicao nem voz. O apelido fica so enquanto a pessoa esta na sala.
 export const MAX = 8;
 // O mundo mudou de mapa e de monstros na 2 e virou livros na 3: todas valem, mas nao se misturam na mesma sala.
-export const VERSOES = [1, 2, 3];
+export const VERSOES = [1, 2, 3, 4];
 const LIMITE = 45, FOLGA = 120, TAMANHO = 16 * 1024;
 
 const quantos = n => Math.min(MAX, Math.max(2, Math.floor(Number(n)) || MAX));
